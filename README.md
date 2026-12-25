@@ -1,6 +1,6 @@
 # Hi, I'm Krish
 
-I'm a sophomore at the University of North Texas interested in AI research and software engineering. I study how agents use evidence and build tools for developers. I'm looking for a summer 2027 internship and can relocate internationally.
+I'm a sophomore at the University of North Texas interested in AI research and software engineering. I study how agents use evidence and build tools for developers. 
 
 ## How should an agent spend a limited research budget?
 
