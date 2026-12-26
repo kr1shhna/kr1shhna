@@ -8,9 +8,9 @@ I’m currently studying how to choose sources when a search has a fixed budget.
 
 [**Badgepath**](https://github.com/kr1shhna/badgepath) · JavaScript
 
-I wanted to see how close I was to my next GitHub badge. Badgepath turns public activity into a pixel-art progress card. GitHub Actions refreshes this one daily.
+I wanted to see how close I was to my next GitHub badge. Badgepath turns public activity into a pixel-art progress card. GitHub Actions refreshes this one hourly.
 
-[![Badgepath showing my progress toward Pull Shark, Galaxy Brain and Starstruck](https://kr1shhna.github.io/badgepath/card.svg)](https://kr1shhna.github.io/badgepath/)
+[![Badgepath showing my progress toward Pull Shark, Galaxy Brain and Starstruck](https://kr1shhna.github.io/badgepath/card.svg?v=hourly)](https://kr1shhna.github.io/badgepath/)
 
 [Try your username](https://kr1shhna.github.io/badgepath/) · [Make your own card](https://github.com/kr1shhna/badgepath#publish-your-own-card)
 
