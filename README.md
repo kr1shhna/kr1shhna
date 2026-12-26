@@ -1,31 +1,31 @@
 # Krish
 
-I’m a sophomore at the University of North Texas looking for a summer 2027 internship in software engineering or machine learning.
+I’m a sophomore at the University of North Texas looking for a **summer 2027 internship** in software engineering or machine learning.
 
-I’m currently studying how to choose sources when a search has a fixed budget. If two sources repeat the same evidence, how much can you gain by reading the first before choosing the second? I use simulations to compare that approach with picking all the sources up front.
+If you can only check a few sources, should you pick them all up front or choose the next one based on what you’ve learned? I’m using simulations to compare these strategies when sources share evidence.
 
 ## Featured projects
 
-[**Badgepath**](https://github.com/kr1shhna/badgepath) · JavaScript
+### [Badgepath](https://github.com/kr1shhna/badgepath) · JavaScript
 
-I wanted to see how close I was to my next GitHub badge. Badgepath turns public activity into a pixel-art progress card. GitHub Actions refreshes this one hourly.
+I built Badgepath to see how close I was to earning my next GitHub badge. It uses public GitHub activity to estimate progress and displays it on a pixel-art card. GitHub Actions refreshes mine hourly.
 
 [![Badgepath showing my progress toward Pull Shark, Galaxy Brain and Starstruck](https://kr1shhna.github.io/badgepath/card.svg?v=hourly)](https://kr1shhna.github.io/badgepath/)
 
-[Try your username](https://kr1shhna.github.io/badgepath/) · [Make your own card](https://github.com/kr1shhna/badgepath#publish-your-own-card)
+[Check your badge progress](https://kr1shhna.github.io/badgepath/) · [Make your own card](https://github.com/kr1shhna/badgepath#publish-your-own-card)
 
-[**json-server-rs**](https://github.com/kr1shhna/json-server-rs) · Rust
+### [json-server-rs](https://github.com/kr1shhna/json-server-rs) · Rust
 
-A local REST API for frontend development. Run it against a JSON file to get routes for reading, filtering, and updating records. I built indexes that load on the first query and added cache invalidation on writes.
+Point json-server-rs at a JSON file and you get a local REST API for reading, filtering, and updating records. I added indexes that load on the first query and made writes invalidate cached results.
 
 [Terminal demo](https://github.com/kr1shhna/json-server-rs/blob/main/docs/demo.gif) · [Benchmarks](https://github.com/kr1shhna/json-server-rs/blob/main/BENCHMARK.md)
 
-## Open source
+## Open source contributions
 
 | Project | My contribution | Status |
 | --- | --- | --- |
-| [DotMap](https://github.com/drgrib/dotmap/pull/129) | Fixed a case where converting a dictionary key could hide a method such as `get`. | Merged |
-| [OpenAI Guided Diffusion](https://github.com/openai/guided-diffusion/pull/172) | Preserves dropout masks during gradient checkpointing, with gradients tested against a run without checkpointing. | In review |
-| [PyTorch torchtune](https://github.com/meta-pytorch/torchtune/pull/3044) | Fixes a Qwen adapter export bug that reordered weights without changing their shapes. | In review |
+| [DotMap](https://github.com/drgrib/dotmap/pull/129) | Prevented converted keys from hiding methods like `get` when method protection is enabled. | Merged |
+| [OpenAI Guided Diffusion](https://github.com/openai/guided-diffusion/pull/172) | Kept dropout masks consistent during checkpoint recomputation and tested gradients against a run without checkpointing. | Open |
+| [PyTorch torchtune](https://github.com/meta-pytorch/torchtune/pull/3044) | Fixed a bug that silently reordered LoRA weights when exporting Qwen2 and Qwen3 adapters. | Open |
 
 [All pull requests](https://github.com/search?q=is%3Apr+author%3Akr1shhna&type=pullrequests) · [Merged contributions](https://github.com/search?q=is%3Apr+author%3Akr1shhna+is%3Amerged&type=pullrequests)
