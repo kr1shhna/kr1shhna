@@ -1,7 +1,6 @@
 # Krish
 
-I’m a sophomore at the University of North Texas looking for a **summer 2027 internship** in software engineering or machine learning.
-
+I’m a sophomore at the University of North Texas 
 If you can only check a few sources, should you pick them all up front or choose the next one based on what you’ve learned? I’m using simulations to compare these strategies when sources share evidence.
 
 ## Featured projects
