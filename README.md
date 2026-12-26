@@ -14,10 +14,10 @@ A local REST API for frontend development. Run it against a JSON file to get rou
 
 ## Open source
 
-| Project | My contribution |
-| --- | --- |
-| [OpenAI Guided Diffusion](https://github.com/openai/guided-diffusion/pull/172) | Preserved dropout masks during gradient checkpointing and tested the gradients against a run without checkpointing. |
-| [PyTorch torchtune](https://github.com/meta-pytorch/torchtune/pull/3044) | Fixed a Qwen adapter export bug that reordered weights without changing their shapes. |
-| [DotMap](https://github.com/drgrib/dotmap/pull/129) | Fixed a case where converting a dictionary key could hide a method such as `get`. |
+| Project | My contribution | Status |
+| --- | --- | --- |
+| [DotMap](https://github.com/drgrib/dotmap/pull/129) | Fixed a case where converting a dictionary key could hide a method such as `get`. | Merged |
+| [OpenAI Guided Diffusion](https://github.com/openai/guided-diffusion/pull/172) | Preserves dropout masks during gradient checkpointing, with gradients tested against a run without checkpointing. | In review |
+| [PyTorch torchtune](https://github.com/meta-pytorch/torchtune/pull/3044) | Fixes a Qwen adapter export bug that reordered weights without changing their shapes. | In review |
 
-[All pull requests](https://github.com/pulls?q=is%3Apr+author%3Akr1shhna) · [Merged contributions](https://github.com/pulls?q=is%3Apr+author%3Akr1shhna+is%3Amerged)
+[All pull requests](https://github.com/search?q=is%3Apr+author%3Akr1shhna&type=pullrequests) · [Merged contributions](https://github.com/search?q=is%3Apr+author%3Akr1shhna+is%3Amerged&type=pullrequests)
