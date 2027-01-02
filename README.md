@@ -1,8 +1,8 @@
 # Hi, I’m Krish
 
-I’m a sophomore at the University of North Texas. I build developer tools in Rust and benchmark how language models run on local hardware.
+I’m a sophomore at the University of North Texas interested in AI research, systems engineering, and the relationship between machine learning and human reasoning.
 
-Lately I’ve been simulating how search agents choose what to read next. When several articles cite the same study, can an agent find more independent evidence by picking one source at a time?
+When several articles cite the same study, how do we decide what to read next? I use simulations to see whether search agents find more independent evidence when they choose each source based on what they’ve already learned.
 
 ## Featured projects
 
