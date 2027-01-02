@@ -28,10 +28,14 @@ How many more merged pull requests until your next Pull Shark badge? Badgepath e
 
 ## Open-source contributions
 
-| Project | My contribution | Status |
-| --- | --- | --- |
-| [DotMap](https://github.com/drgrib/dotmap/pull/129) | Prevented converted keys from hiding methods like `get` when method protection is enabled. | Merged |
-| [OpenAI Guided Diffusion](https://github.com/openai/guided-diffusion/pull/172) | Kept dropout masks consistent during checkpoint recomputation and tested gradients against a run without checkpointing. | Open |
-| [PyTorch torchtune](https://github.com/meta-pytorch/torchtune/pull/3044) | Fixed a bug that silently reordered LoRA weights when exporting Qwen2 and Qwen3 adapters. | Open |
+### Selected merged pull requests
 
-[All pull requests](https://github.com/search?q=is%3Apr+author%3Akr1shhna&type=pullrequests) · [Merged contributions](https://github.com/search?q=is%3Apr+author%3Akr1shhna+is%3Amerged&type=pullrequests)
+| Pull request | What changed |
+| --- | --- |
+| [Rust · Cargo #18015](https://github.com/rust-lang/cargo/pull/18015) | Helped land [@pveierland](https://github.com/pveierland)’s optimization, split into commits by [@epage](https://github.com/epage). Cargo now skips walking the dependency graph when it has no dependency file to write. |
+| [NetworKit #1995](https://github.com/networkit/networkit/pull/1995) | Replaced assertions in the Mocnik graph generator with runtime checks. Invalid inputs that could crash a release build now raise a Python `ValueError`. |
+| [Microsoft TypeChat #599](https://github.com/microsoft/TypeChat/pull/599) | Fixed a mismatch between Zod and generated TypeScript so both accept an empty string as a numeric key when a schema uses `readonly` or `default`. |
+| [rangemap #134](https://github.com/jeffparsons/rangemap/pull/134) | Fixed `union()` so adjacent ranges like `0..5` and `5..10` merge into `0..10`, matching the union operator. |
+| [Paperless-AI #1212](https://github.com/clusterzx/paperless-ai/pull/1212) | Fixed a folder watcher that stopped at the first unreadable file. It now imports the remaining documents and retries the skipped file on the next scan. |
+
+[All merged contributions](https://github.com/search?q=is%3Apr+author%3Akr1shhna+is%3Amerged+is%3Apublic+-user%3Akr1shhna&type=pullrequests) · [All pull requests](https://github.com/search?q=is%3Apr+author%3Akr1shhna&type=pullrequests)
